@@ -198,8 +198,6 @@ db.js → auth.js → inventory.js → billing.js → reports.js → customer.js
 
 ---
 
-## 📸 Screenshots
-
 ### Login — Dual Role Selection
 The login page presents two tabs: **Pharmacist** (username + password) and **Customer** (name + phone only).
 
